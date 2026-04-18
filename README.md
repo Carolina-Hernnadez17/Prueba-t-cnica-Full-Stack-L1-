@@ -220,4 +220,4 @@ npm test
 
 ### Frontend
 
-- `NEXT_PUBLIC_API_URL` = URL pública del backend, por defecto `http://localhost:3001`
+- `NEXT_PUBLIC_API_URL` = URL pública del backend, por defecto `http://localhost:3000`
